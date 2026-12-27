@@ -1,0 +1,699 @@
+{
+  "cert": "e93a9ac5af2aa64347917b447dec18234903b6bee4b424860f7516e534c64f7a",
+  "goals": "d7fe507f545290b08eb7cd2b4d5f49c3c08633e9eeb81c9028259469e60d9371",
+  "empty": [
+    8,
+    11,
+    13,
+    36,
+    38,
+    62,
+    63
+  ],
+  "rules": {
+    "0": {
+      "singles": 42,
+      "pairs": 6384,
+      "triples": 0,
+      "by_corner": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha": "20e29dde689b169e949e217f3a45ccf4c296d95ee650c18ed2bfd821c99844ad"
+    },
+    "1": {
+      "singles": 9,
+      "pairs": 6971,
+      "triples": 482366,
+      "by_corner": [
+        0,
+        0,
+        257494,
+        224872
+      ],
+      "sha": "79075ef799416c77f7efeb6d62e2f1eb14ac290708c5de32bfc1a6d4c13864e9"
+    },
+    "2": {
+      "singles": 0,
+      "pairs": 5084,
+      "triples": 1010850,
+      "by_corner": [
+        259518,
+        277610,
+        208420,
+        265302
+      ],
+      "sha": "a7b193c7e69fe74c16c33f078fc29cc107cfebc12b9b0f0dad640373ec768e7a"
+    },
+    "3": {
+      "singles": 0,
+      "pairs": 5496,
+      "triples": 1077634,
+      "by_corner": [
+        277610,
+        252440,
+        265302,
+        282282
+      ],
+      "sha": "d4f3f56899cfb0593053d01e583286815cd4f11f1bba4e822ada2f1483b2471f"
+    },
+    "4": {
+      "singles": 0,
+      "pairs": 6362,
+      "triples": 682536,
+      "by_corner": [
+        208420,
+        265302,
+        0,
+        208814
+      ],
+      "sha": "70bffa7cc63da840c5e2dd23136e54eb75e017b54846c25903b965f26c7fbf16"
+    },
+    "5": {
+      "singles": 0,
+      "pairs": 5256,
+      "triples": 1028652,
+      "by_corner": [
+        265302,
+        282282,
+        208814,
+        272254
+      ],
+      "sha": "15e62a13c6d7960a6b7f1bb211375a8368c4d571210b3b265c921a09303b8c14"
+    },
+    "6": {
+      "singles": 19,
+      "pairs": 11459,
+      "triples": 524694,
+      "by_corner": [
+        252440,
+        0,
+        272254,
+        0
+      ],
+      "sha": "4a5672055875b6bbf335e56e5f5b07da0aaab85e21db4b77161378a62ddf4aba"
+    },
+    "7": {
+      "singles": 0,
+      "pairs": 6698,
+      "triples": 272254,
+      "by_corner": [
+        0,
+        272254,
+        0,
+        0
+      ],
+      "sha": "b832d6fadd6507921a994549eb32f9ab805dc8b91fe087974f89635c3966e2aa"
+    },
+    "9": {
+      "singles": 18,
+      "pairs": 14424,
+      "triples": 259518,
+      "by_corner": [
+        0,
+        0,
+        0,
+        259518
+      ],
+      "sha": "fafb1a60cab20f4b280444b7730b56465a9cb170dbf541b548919d92988e45d8"
+    },
+    "10": {
+      "singles": 10,
+      "pairs": 5374,
+      "triples": 362332,
+      "by_corner": [
+        0,
+        0,
+        224872,
+        137460
+      ],
+      "sha": "ebf8dd354dec9ed5998774ee1bafe2776dfb7b31e4354232835d3182af02cda4"
+    },
+    "12": {
+      "singles": 19,
+      "pairs": 16257,
+      "triples": 272254,
+      "by_corner": [
+        272254,
+        0,
+        0,
+        0
+      ],
+      "sha": "1883ee20e38b779d204b1d6db0a5eac3277ac488e1ad53b2b04086dda287222a"
+    },
+    "14": {
+      "singles": 0,
+      "pairs": 1544,
+      "triples": 1041406,
+      "by_corner": [
+        257494,
+        252522,
+        265938,
+        265452
+      ],
+      "sha": "eef8ad6232bfffabe018e4184912531fefe7a4c155a18656fd46496178ac1473"
+    },
+    "15": {
+      "singles": 0,
+      "pairs": 1626,
+      "triples": 1025242,
+      "by_corner": [
+        252522,
+        246028,
+        265452,
+        261240
+      ],
+      "sha": "4ee93e13c21f09481d2f565094c5440b89f88304192992e8bbd33affed833023"
+    },
+    "16": {
+      "singles": 0,
+      "pairs": 2086,
+      "triples": 1065804,
+      "by_corner": [
+        265938,
+        261240,
+        268008,
+        270618
+      ],
+      "sha": "ba121f9d5a03b82929c74c7630e4ae7e8a5949b53c85c3509176f81ed5ff2e58"
+    },
+    "17": {
+      "singles": 0,
+      "pairs": 1634,
+      "triples": 999540,
+      "by_corner": [
+        246028,
+        236014,
+        261240,
+        256258
+      ],
+      "sha": "e30b9f27ff1f0316a65c0b60da7e1fc6efed6e475c268f002cb26282d415a67d"
+    },
+    "18": {
+      "singles": 0,
+      "pairs": 1174,
+      "triples": 947094,
+      "by_corner": [
+        236014,
+        224872,
+        247870,
+        238338
+      ],
+      "sha": "572de6f586f098e3a75bfaa96c71c6d5a7a8baf549811d07de407f87a3afe24d"
+    },
+    "19": {
+      "singles": 0,
+      "pairs": 834,
+      "triples": 1000140,
+      "by_corner": [
+        247870,
+        242926,
+        256258,
+        253086
+      ],
+      "sha": "2f5e0de1c07fe94fba39a7cc903831614797a8a90019627f3f476bbda055cae1"
+    },
+    "20": {
+      "singles": 0,
+      "pairs": 616,
+      "triples": 972894,
+      "by_corner": [
+        242926,
+        238338,
+        248550,
+        243080
+      ],
+      "sha": "fd160e8ae3abd842a9f0e50da4ba3aeaab8fa1d3ec41ae9387e3ca619931e786"
+    },
+    "21": {
+      "singles": 0,
+      "pairs": 294,
+      "triples": 993312,
+      "by_corner": [
+        248550,
+        246272,
+        250790,
+        247700
+      ],
+      "sha": "46b6c8809f38004941612f009f768013bcff248f01652bdca172a594329bb0a2"
+    },
+    "22": {
+      "singles": 0,
+      "pairs": 248,
+      "triples": 1001768,
+      "by_corner": [
+        250790,
+        247700,
+        253086,
+        250192
+      ],
+      "sha": "4442658b0f66a7a020800014b75d1f78fbb7fb92ac957d260befacf0fb189904"
+    },
+    "23": {
+      "singles": 0,
+      "pairs": 300,
+      "triples": 982880,
+      "by_corner": [
+        246272,
+        243080,
+        247700,
+        245828
+      ],
+      "sha": "7c9a08a0b0ec0f4cc3a1db1df9b8f54ce1af291acb4a685baf2f53a660585f8d"
+    },
+    "24": {
+      "singles": 0,
+      "pairs": 296,
+      "triples": 992086,
+      "by_corner": [
+        247700,
+        245828,
+        250192,
+        248366
+      ],
+      "sha": "8497f6c609ca1dbe0680d0000c01b5295e586f13cb0a16d669a139cc6483bced"
+    },
+    "25": {
+      "singles": 0,
+      "pairs": 778,
+      "triples": 1053066,
+      "by_corner": [
+        261240,
+        259636,
+        267232,
+        264958
+      ],
+      "sha": "115d195e13b5785949ed3918d08b8eae27caf0bf50fd2601e5a2019f9189140d"
+    },
+    "26": {
+      "singles": 0,
+      "pairs": 742,
+      "triples": 1044344,
+      "by_corner": [
+        259636,
+        256258,
+        264958,
+        263492
+      ],
+      "sha": "49a90564c8a148fb1e611bb398754feca2937464fa6fa3d591db2b4141ee5f3d"
+    },
+    "27": {
+      "singles": 0,
+      "pairs": 1078,
+      "triples": 1069542,
+      "by_corner": [
+        267232,
+        263492,
+        270618,
+        268200
+      ],
+      "sha": "6fb7f174a16fca9cbda3494767bc55ad189e3e0c34ce97ac3c880194e4c2e0c7"
+    },
+    "28": {
+      "singles": 0,
+      "pairs": 770,
+      "triples": 1033174,
+      "by_corner": [
+        256258,
+        253086,
+        263492,
+        260338
+      ],
+      "sha": "599660730a4f04e3a28a650df4ae52c45889e60a026089fe0f5ba1742b616456"
+    },
+    "29": {
+      "singles": 0,
+      "pairs": 584,
+      "triples": 1011104,
+      "by_corner": [
+        253086,
+        248366,
+        256338,
+        253314
+      ],
+      "sha": "81edcc6d5240c091e935e840228cb66b30351748b9ffb53c5fe155a5d9b055b8"
+    },
+    "30": {
+      "singles": 0,
+      "pairs": 554,
+      "triples": 1026356,
+      "by_corner": [
+        256338,
+        253314,
+        260338,
+        256366
+      ],
+      "sha": "c0a84c0384f244a604a1ecf2417ceaef9993556f433515d0b66ed4e723c3b584"
+    },
+    "31": {
+      "singles": 0,
+      "pairs": 1056,
+      "triples": 1051558,
+      "by_corner": [
+        263492,
+        256366,
+        268200,
+        263500
+      ],
+      "sha": "0d689e3dedefc1a1ee4ccaba6289865782f17798b0bf3cdfaa402ebb52a475be"
+    },
+    "32": {
+      "singles": 0,
+      "pairs": 2740,
+      "triples": 1072204,
+      "by_corner": [
+        268008,
+        270618,
+        259518,
+        274060
+      ],
+      "sha": "5e1ccfe9f799eb6bd32c9007bf3dfb8f6a657302e9693d996875ecf5217a12c6"
+    },
+    "33": {
+      "singles": 0,
+      "pairs": 2798,
+      "triples": 1085788,
+      "by_corner": [
+        270618,
+        263500,
+        274060,
+        277610
+      ],
+      "sha": "ffdbb5c1920e40cfd43f2eceab18b898363bf63aee49e37c0026c45e15f65e18"
+    },
+    "34": {
+      "singles": 0,
+      "pairs": 4206,
+      "triples": 212894,
+      "by_corner": [
+        0,
+        212894,
+        0,
+        0
+      ],
+      "sha": "9f1331690b8f091789b5a333ddf38e62f1f0ea76eb9f8fc5b19c54aa06c2c831"
+    },
+    "35": {
+      "singles": 0,
+      "pairs": 6446,
+      "triples": 680832,
+      "by_corner": [
+        212894,
+        259518,
+        0,
+        208420
+      ],
+      "sha": "fa4132ca973559a121f8af30b2b56233a5e0b5fd6beec01c958f40c4cad7e923"
+    },
+    "37": {
+      "singles": 0,
+      "pairs": 3940,
+      "triples": 208420,
+      "by_corner": [
+        0,
+        208420,
+        0,
+        0
+      ],
+      "sha": "af5a2e5b2f47c1e54bf4e6d7c36b2f29a1d3e3057c957e86a5725e9ea186a293"
+    },
+    "39": {
+      "singles": 53,
+      "pairs": 7473,
+      "triples": 0,
+      "by_corner": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha": "4e208dce2b4781228dd20ea3789d11a7e990e098f4fb3b578ab35ff650368b2c"
+    },
+    "40": {
+      "singles": 0,
+      "pairs": 1266,
+      "triples": 897274,
+      "by_corner": [
+        224872,
+        209368,
+        238338,
+        224696
+      ],
+      "sha": "cc0c76a5ace815027c8844b01830a924b7ab45ccb820cac74554240188590588"
+    },
+    "41": {
+      "singles": 0,
+      "pairs": 308,
+      "triples": 950816,
+      "by_corner": [
+        238338,
+        234540,
+        240028,
+        237910
+      ],
+      "sha": "de0a7eb091b5643167b8e73788641ff8bd5f0d2cd7069cf69ad8392304ba713e"
+    },
+    "42": {
+      "singles": 0,
+      "pairs": 302,
+      "triples": 962018,
+      "by_corner": [
+        240028,
+        237910,
+        243080,
+        241000
+      ],
+      "sha": "32bf83a25a2a2c2f47558c2feb49bf634c84044a124601c8e0c0430091787fd4"
+    },
+    "43": {
+      "singles": 0,
+      "pairs": 446,
+      "triples": 945502,
+      "by_corner": [
+        234540,
+        231814,
+        241000,
+        238148
+      ],
+      "sha": "905996c3c397036e52cfd0a9e4de9ac65009ef413d978ae76e990b242dc9da86"
+    },
+    "44": {
+      "singles": 0,
+      "pairs": 296,
+      "triples": 973424,
+      "by_corner": [
+        243080,
+        241000,
+        245828,
+        243516
+      ],
+      "sha": "fbc9b53de833710a4fce4cdd4061b2c546fc675578308df105d92d8d1ffb94c4"
+    },
+    "45": {
+      "singles": 0,
+      "pairs": 300,
+      "triples": 983884,
+      "by_corner": [
+        245828,
+        243516,
+        248366,
+        246174
+      ],
+      "sha": "27ebaddc04ebacee2e2d0069d383669ff452f3168dcd956e5eeb222963b4f72c"
+    },
+    "46": {
+      "singles": 0,
+      "pairs": 424,
+      "triples": 968458,
+      "by_corner": [
+        241000,
+        238148,
+        246174,
+        243136
+      ],
+      "sha": "414efcacf30c4fd745c9940c7d881cc90f38003d5517ebb4389e55e3bf98ce0b"
+    },
+    "47": {
+      "singles": 0,
+      "pairs": 878,
+      "triples": 937396,
+      "by_corner": [
+        231814,
+        224696,
+        243136,
+        237750
+      ],
+      "sha": "45f96ecf34c65560e05ee0aecae9d79c899a8a46ab11953f9afa6c5ef19e9162"
+    },
+    "48": {
+      "singles": 0,
+      "pairs": 1826,
+      "triples": 861434,
+      "by_corner": [
+        209368,
+        190486,
+        237750,
+        223830
+      ],
+      "sha": "a92fe9f7dc7e69962202307db7e9e63d8a2648d486be63d3cdc24a925408c4ba"
+    },
+    "49": {
+      "singles": 0,
+      "pairs": 520,
+      "triples": 992884,
+      "by_corner": [
+        248366,
+        243136,
+        253314,
+        248068
+      ],
+      "sha": "57437489ac1a95baadc24c4e6aa9b6c55f9f68cbe1b856b26d3f6db205e8623e"
+    },
+    "50": {
+      "singles": 0,
+      "pairs": 590,
+      "triples": 1010452,
+      "by_corner": [
+        253314,
+        248068,
+        256366,
+        252704
+      ],
+      "sha": "22668b36b81963ec14ebffb3ae6e0ed3e67d1a70390ffc16921e67bed77d6485"
+    },
+    "51": {
+      "singles": 0,
+      "pairs": 798,
+      "triples": 980984,
+      "by_corner": [
+        243136,
+        237750,
+        252704,
+        247394
+      ],
+      "sha": "c9bc7fc2ff887a0824e85455a9ecff06c970140536d95b7e6e211e989130d968"
+    },
+    "52": {
+      "singles": 0,
+      "pairs": 756,
+      "triples": 1032300,
+      "by_corner": [
+        256366,
+        252704,
+        263500,
+        259730
+      ],
+      "sha": "ae8cbb8d341ce527fce8ae97476fdf2f5d6334f7f36671bc008734268ca0a5ce"
+    },
+    "53": {
+      "singles": 0,
+      "pairs": 768,
+      "triples": 1015964,
+      "by_corner": [
+        252704,
+        247394,
+        259730,
+        256136
+      ],
+      "sha": "f373115b33ca5dea5eac38d40d45c6a347620108550748e2c9053c220080e331"
+    },
+    "54": {
+      "singles": 0,
+      "pairs": 1616,
+      "triples": 963924,
+      "by_corner": [
+        237750,
+        223830,
+        256136,
+        246208
+      ],
+      "sha": "b5ec76b591adbfa4e39486efa75e61e75f08fee88424dca69037be0d56a50afa"
+    },
+    "55": {
+      "singles": 0,
+      "pairs": 2808,
+      "triples": 735300,
+      "by_corner": [
+        190486,
+        137460,
+        223830,
+        183524
+      ],
+      "sha": "7471513e3eb6047309d647151e41d08766e1ad67d4c48bd169982cb723c85e6e"
+    },
+    "56": {
+      "singles": 0,
+      "pairs": 2530,
+      "triples": 867390,
+      "by_corner": [
+        223830,
+        183524,
+        246208,
+        213828
+      ],
+      "sha": "789488f07d452e7685c1c792eaeb8f1e0c71c969d67cb907c3ebb1483ddaab0a"
+    },
+    "57": {
+      "singles": 0,
+      "pairs": 4442,
+      "triples": 1007378,
+      "by_corner": [
+        263500,
+        213828,
+        277610,
+        252440
+      ],
+      "sha": "efef02266a5c7e07c00e33d5292cce7f8abcc4c144ecb06fc4a7f9670bac9983"
+    },
+    "58": {
+      "singles": 8,
+      "pairs": 2778,
+      "triples": 137460,
+      "by_corner": [
+        0,
+        0,
+        137460,
+        0
+      ],
+      "sha": "701134781adea830324f43c23d1a081f7eb0f4568bdacb35cda06740515e3613"
+    },
+    "59": {
+      "singles": 7,
+      "pairs": 5243,
+      "triples": 392714,
+      "by_corner": [
+        137460,
+        0,
+        213828,
+        41426
+      ],
+      "sha": "18ed667e3b04db4be8fcad3f317c79be868db23e41df64c6028bfd719536affb"
+    },
+    "60": {
+      "singles": 0,
+      "pairs": 6276,
+      "triples": 647346,
+      "by_corner": [
+        213828,
+        41426,
+        252440,
+        139652
+      ],
+      "sha": "c030ca6af546dae507d6618727bc68ba6859e0857a6d0db599d7e7d257f57bd0"
+    },
+    "61": {
+      "singles": 9,
+      "pairs": 2827,
+      "triples": 139652,
+      "by_corner": [
+        0,
+        0,
+        139652,
+        0
+      ],
+      "sha": "c6304f3d90ec1db127a100e8be97dd14322b8cf3a24b0f2a7b247de3a83f4b5f"
+    }
+  }
+}

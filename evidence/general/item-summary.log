@@ -1,0 +1,9 @@
+missing, duplicate, substituted, nonfinite controls rejected
+code 848b0c2314deb45efd4628af5f1514a76fc41136ec8ceb5e87d2bf69e3698a4e
+code f85b2248dad23d3d785394980c3b30156fa863dc4dd921929a2ca56a011e4b32
+subdivision code 78ff662b99e4c3587180c9382f8a788b8ecbf40fa8463fe0815947b5324f52c8
+rectangles 52173 active 57 missing 0 duplicates 0 final pairs 2973861
+input counts by level {0: 2973861, 1: 19212, 2: 1, 3: 1} last evaluation by level {0: 2954649, 1: 19211, 3: 1} CPU seconds {0: 883.5080400000002, 1: 86.57549200000001, 2: 0.019169, 3: 0.09171}
+method codes {0: 6767, 1: 474, 2: 816612, 3: 1856728, 4: 16, 5: 7, 6: 10885, 7: 282372}
+open 0 peak (bound,leaf,code,level),rule ((9.739510948996923e-08, 49271, 3, 0), 57)
+ordered complete evidence SHA256 <IIdII> 45f8a88087c5b1ea84523d5818f504e20c49c6cf2029344cd636b24e22065566

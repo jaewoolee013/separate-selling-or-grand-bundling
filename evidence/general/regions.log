@@ -1,0 +1,5 @@
+SHA256 c6da010e307ea1398a9b140bd2ea4c37eecbd7c34ebe3fd5c6c00a4735aab868
+leaves 52173 q strips, minimum c*q-1 at covered end (468, Fraction(20282409583156981170169, 20282409603651670423947251286016))
+reject ('gap', 0.0021, 0.0022500000000000003, 2.1e-09)
+reject ('range', 0)
+range cover PASS, not a check of corner heights

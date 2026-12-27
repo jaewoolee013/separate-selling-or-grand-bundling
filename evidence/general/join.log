@@ -1,0 +1,9 @@
+Common inputs: active 57 bins 7 nodes 194 tau 22 H 66348 Q=P+E 11058 Amax 4.0
+avgD degree 3 remainder <= 2.0002000200020005e-17
+avgD degree 7 remainder <= 1.1223344556677892e-17
+switches and budget PASS
+
+real	0m1.056s
+user	0m0.979s
+sys	0m0.036s
+exit 0

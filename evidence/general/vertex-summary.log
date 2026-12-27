@@ -1,0 +1,5 @@
+rules 57 empty [8, 11, 13, 36, 38, 62, 63] counts {'singles': 194, 'pairs': 171580, 'triples': 45948492} terms 46120266
+terminal mesh counts {8: 45682181, 16: 437468, 32: 617}
+cpu_s 174.91026000000002 max process RSS KiB 21776
+peak_rule 17 peak_upper 2.3394998991930929 exact_upper 5268085437119663/2251799813685248 goal_slack 8.069071311012976e-10
+PASS all rule counts match, all upper bounds below 2.3394999, reserved 1e-7.
