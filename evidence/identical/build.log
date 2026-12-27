@@ -1,0 +1,12 @@
+MPFR directed containment 50436 PASS
+0ef866c1fbf6dc0aeb514c26edc170d177eaa0530f41eeeb80c054b525a1e353  grouped/driver
+MPFR directed containment 50436 PASS
+0afeed8c576338f54b24a81fc167871f0e71f4ba61ab741765e5957aff7510ed  driver
+MPFR directed containment 50436 PASS
+1bba1ca75c7d69aae2798b6528d0eded3763efc98d6c36a902f359bc99a3a4b0  driver
+MPFR directed containment 50436 PASS
+63862dbbd1c18f0d172325ee859f5bfdcf9cf86ea25bcc372ff59dc8eba048ef  driver
+
+real	0m21.339s
+user	0m20.452s
+sys	0m0.875s

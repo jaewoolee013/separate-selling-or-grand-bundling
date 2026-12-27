@@ -1,0 +1,9 @@
+start 2026-12-27T06:47:37Z
+binaries {'orig26/grouped/driver': '0ef866c1fbf6dc0aeb514c26edc170d177eaa0530f41eeeb80c054b525a1e353', 'refine/driver': '1bba1ca75c7d69aae2798b6528d0eded3763efc98d6c36a902f359bc99a3a4b0', 'vec/driver': '0afeed8c576338f54b24a81fc167871f0e71f4ba61ab741765e5957aff7510ed'}
+passed 101536 max 1.5799696203973146 different bounds or winning groups 0
+
+real	18m14.818s
+user	35m59.529s
+sys	0m30.219s
+exit 0
+end 2026-12-27T07:05:52Z

@@ -1,0 +1,8 @@
+INPUT a2cd5e3ee5828d0dfe77152b6edff47279b12680e15925bc252ad30cdcf87660 rows 101536 geometry_sha256 560facf87b64ae4ad7def21562fc90d0ea0575624420c877e407fb2fdecc4242
+PROOF ca7060422f7a3a2baad783b6beb400824a81c47cec64645334aebab3a20212ff
+PASS structural only {'leaves': 205043, 'depth': 25, 'm_slabs': 395, 'excluded': 1072, 'covered': 149929, 'c_ray': 395, 'm_ray': 556, 'from_zero': 20, 'trees': 6109, 'distinct_rows': 96334} cpu_s 4.89 rss_KiB 149940
+
+real	0m5.238s
+user	0m4.676s
+sys	0m0.433s
+exit 0
