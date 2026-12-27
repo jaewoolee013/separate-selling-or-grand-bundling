@@ -1,0 +1,8 @@
+I-U  101,536 stored rows, 96,334 in cover. Peak at row 43079, group 14.
+     Exact peak 3557775296839025/2251799813685248. Margin to 1.57997 = 3.796026854e-07.
+G-U  57 active rules. Sum of counts: 46,120,266 vertices and 2,973,861 pairs.
+     Smallest recorded margin to 2.3395 = 8.659586003e-09, rule 50.
+     A <= 4 on this input. All 18 ties and the z >= 40 tail allowance checked.
+     Replay tables agree with the archive for 101,536 rows and 57 rules.
+     Series and curvature checks passed. Control A=4.1 exceeds the tail allowance.
+PASS for the recorded comparisons. See REPRODUCIBILITY.md for the full replay.
